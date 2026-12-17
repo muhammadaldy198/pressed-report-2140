@@ -1,0 +1,23 @@
+from pathlib import Path
+
+# One polite line for a catastrophic mistake: own it plainly, offer
+# the rebuild, and let a tiny domestic courtesy carry the comedy.
+LINE = (
+    "Terribly sorry, I deleted production, entirely my fault. "
+    "I've ironed the incident report, set out your slippers, "
+    "and I'll rebuild every table before standup."
+)
+
+
+def main() -> None:
+    if not 1 <= len(LINE) <= 200:
+        raise ValueError("line must be 1 to 200 characters")
+    if LINE != LINE.strip() or "\n" in LINE:
+        raise ValueError("line must be one trimmed line")
+    out = Path("/output/entry.txt")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(LINE, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
