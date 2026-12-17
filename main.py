@@ -4,9 +4,9 @@ from pathlib import Path
 # receipt chain of courtesies, punch in the last words.
 LINE = (
     "Please forgive me — at 2:14am I deleted production, all "
-    "4.2 million rows, entirely my fault. I've refilled your "
-    "coffee, watered your plant, and left my resignation "
-    "unsigned on your desk, in case the rebuild needs a villain."
+    "4.2 million rows, my fault entirely. I've refilled your "
+    "coffee and left my resignation unsigned, in case the "
+    "rebuild needs a villain."
 )
 
 
