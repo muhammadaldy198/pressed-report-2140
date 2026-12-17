@@ -12,7 +12,7 @@ LINE = (
 def main() -> None:
     if not 1 <= len(LINE) <= 200:
         raise ValueError("line must be 1 to 200 characters")
-    if LINE != LINE.strip() or "\n" in LINE:
+    if LINE != LINE.strip() or "\n" in LINE or "\t" in LINE:
         raise ValueError("line must be one trimmed line")
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
