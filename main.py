@@ -3,9 +3,9 @@ from pathlib import Path
 # One polite line for a catastrophic mistake: own it plainly, offer
 # the rebuild, and let a tiny domestic courtesy carry the comedy.
 LINE = (
-    "Terribly sorry, I deleted production, entirely my fault. "
-    "I've ironed the incident report, set out your slippers, "
-    "and I'll rebuild every table before standup."
+    "Please forgive me — I deleted production, completely my fault. "
+    "I've put a coaster under your coffee, and I'll personally "
+    "rebuild every table and sit with you until it's back."
 )
 
 
